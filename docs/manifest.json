@@ -5,5 +5,6 @@
   "entrypoints": {
     "countries": "countries.json",
     "regions": "regions.json"
-  }
+  },
+  "name": "3D Earth"
 }
